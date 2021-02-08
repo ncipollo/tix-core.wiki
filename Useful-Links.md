@@ -1,0 +1,4 @@
+- Kotlin markdown: https://github.com/JetBrains/markdown
+- Jetpack compose: tutorials: https://github.com/JetBrains/compose-jb/tree/master/tutorials
+- Kotlin native project: https://kotlinlang.org/docs/tutorials/native/using-intellij-idea.html
+- Kotlin serialize (yml): https://github.com/Kotlin/kotlinx.serialization/blob/master/formats/README.md
