@@ -1,3 +1,4 @@
+- Gradle repo: https://docs.gradle.org/current/userguide/declaring_repositories.html#sec:repository-content-filtering
 - Jetpack compose: tutorials: https://github.com/JetBrains/compose-jb/tree/master/tutorials
 - Kotlin markdown: https://github.com/JetBrains/markdown
 - Kotlin native project: https://kotlinlang.org/docs/tutorials/native/using-intellij-idea.html
