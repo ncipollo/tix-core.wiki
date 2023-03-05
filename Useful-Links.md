@@ -4,4 +4,6 @@
 - Kotlin native project: https://kotlinlang.org/docs/tutorials/native/using-intellij-idea.html
 - Kotlin serialize (yml): https://github.com/Kotlin/kotlinx.serialization/blob/master/formats/README.md
 - Ktor client: https://ktor.io/docs/http-client-multiplatform.html#posix-compatible-desktops-macos-linux-windows
-- Publishing to MavenCentral: https://central.sonatype.org/publish/publish-guide/
+- Publishing
+  - Publishing to MavenCentral: https://central.sonatype.org/publish/publish-guide/
+  - Publishing a MPP artifact: https://kotlinlang.org/docs/multiplatform-publish-lib.html
