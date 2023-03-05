@@ -6,4 +6,4 @@
 - Ktor client: https://ktor.io/docs/http-client-multiplatform.html#posix-compatible-desktops-macos-linux-windows
 - Publishing
   - Publishing to MavenCentral: https://central.sonatype.org/publish/publish-guide/
-  - Publishing a MPP artifact: https://kotlinlang.org/docs/multiplatform-publish-lib.html
+  - Publishing a Kotlin MPP artifact: https://kotlinlang.org/docs/multiplatform-publish-lib.html
